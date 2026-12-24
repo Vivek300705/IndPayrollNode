@@ -1,0 +1,14 @@
+{
+  "name": "indpayroll-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: a typed Node client for the INDPayroll Payroll Engine API.",
+  "type": "module",
+  "exports": { "types": "./index.d.ts", "default": "./index.js" },
+  "files": ["index.js", "index.d.ts", "api.d.ts"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "types": "npx -y @redocly/cli@2 bundle https://www.indpayroll.com/openapi/payroll-engine/openapi.yaml -o api.json && npx -y openapi-typescript@7 api.json -o api.d.ts"
+  }
+}
